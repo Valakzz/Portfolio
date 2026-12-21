@@ -1,0 +1,65 @@
+footer{
+  padding: 150px 20px;
+  background-color: #8d70ef;
+}
+
+.informacao{
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+footer span{
+  font-size: 20px;
+  color: #fff;
+}
+.contato h3{
+  color: #D3D3D3;
+  font-size: 1.95rem;
+  position: relative;
+}
+
+.contato{
+  position: relative;
+}
+
+.contato::before{
+  position: absolute;
+  content: "";
+  width: 100px;
+  height: 100px;
+  top: -30px;
+  left: -20px;
+  background: url("../img/Frame13footer.png") no-repeat center / contain;
+  pointer-events: none;
+}
+.redeSociais{
+  display: flex;
+  flex-direction: column;   
+  align-items: flex-start;  
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+.itemContato{
+  display: flex;        
+  align-items: center;
+  gap: 10px;
+  font-size: 25px;
+  color: #D3D3D3;
+  text-decoration: none;
+}
+
+.itemContato img{
+  width: 28px;
+  height: auto;
+}
+
+.itemContato span{
+  font-size: inherit;      
+  color: inherit;
+}
+
+
