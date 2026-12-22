@@ -73,3 +73,26 @@ footer span{
   font-size: 16px;
   color: #D3D3D3;
 }
+
+@media (max-width: 800px) {
+  footer {
+    padding: 80px 20px 40px;
+  }
+  .informacao {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 80px;
+  }
+  .redeSociais {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 40px 0 0;
+  }
+  .itemContato {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    font-size: 1.125rem;
+  }
+  .itemContato span {
+    overflow-wrap: anywhere;
+  }
+}
