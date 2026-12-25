@@ -11,6 +11,21 @@
   opacity: 0.41;
 }
 
+.experiencia .subtitulo{
+  position: relative;
+}
+
+.experiencia .subtitulo::before{
+  content: "";
+  background: url("../img/mandala.svg") no-repeat ;
+  position: absolute;
+  width: 1000px;
+  height: 1000px;
+  top: -100px;
+  left: -1000px;
+  z-index: -1;
+}
+
 .experiencia-texto {
   font-size: 1.5rem;
   line-height: 1.33;
@@ -32,7 +47,14 @@
   border-radius: 5px;
   position: relative;
   gap: 10px 20px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
+.empresa:hover {
+  transform: translateY(-10px);
+}
+
 .empresa::before {
   content: "";
   display: block;
@@ -83,6 +105,9 @@
   .experiencia {
     grid-template-columns: 1fr;
     gap: 40px;
+  }
+  .experiencia .subtitulo::before {
+    display: none;
   }
   .experiencia .subtitulo {
     color: #3e1bb1;
